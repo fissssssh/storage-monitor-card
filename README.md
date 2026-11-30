@@ -1,6 +1,6 @@
 # Storage Monitor Card
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
 [![GitHub release](https://img.shields.io/github/v/release/fissssssh/storage-monitor-card?style=flat-square)](https://github.com/fissssssh/storage-monitor-card/releases)
 [![License](https://img.shields.io/github/license/fissssssh/storage-monitor-card?style=flat-square)](LICENSE)
 
@@ -26,32 +26,34 @@ The screenshots above are taken in Home Assistant; the card follows the Home Ass
 - YAML configuration and a basic visual editor.
 - No vendor-specific integration or backend dependency.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-The card works with the built-in **Marketplace** in Home Assistant 2026.11 and newer, and with **HACS** on Home Assistant 2026.10 and older.
+Storage Monitor Card is in the [HACS](https://hacs.xyz/) catalog and the Home Assistant Marketplace catalog, so you can search for it and install it directly.
 
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=fissssssh&repository=storage-monitor-card&category=plugin)
 
 ### Marketplace (Home Assistant 2026.11+)
 
-Storage Monitor Card is not part of the catalog yet, so add it from its GitHub link first:
-
 1. Go to **Settings → Marketplace**.
-2. In the upper-right corner, select **Add from link**.
-3. Enter `https://github.com/fissssssh/storage-monitor-card` and select **Add**. If the type is not detected, choose **Dashboard**.
-4. Open **Storage Monitor Card** in the list and select **Install**.
-5. Reload your browser to load the dashboard resource.
-
-The Marketplace installs the card into `www/community/storage-monitor-card/` and adds the dashboard resource automatically. If you manage resources in YAML, add the resource shown in the install dialog — see [Dashboard resources](#dashboard-resources) below.
+2. Search for **Storage Monitor Card**.
+3. Open **Storage Monitor Card** and select **Install**.
+4. Reload your browser to load the dashboard resource.
 
 ### HACS (Home Assistant 2026.10 and older)
 
 1. Install [HACS](https://hacs.xyz/) if you have not already.
 2. Open **HACS → Dashboard**.
-3. Open the three-dot menu in the top right corner and choose **Custom repositories**.
-4. Add `https://github.com/fissssssh/storage-monitor-card` with category **Dashboard**.
-5. Search for **Storage Monitor Card**, open it and click **Download**.
-6. Reload Home Assistant when prompted.
+3. Search for **Storage Monitor Card**.
+4. Open it and click **Download**.
+5. Reload Home Assistant when prompted.
+
+### If the card is not listed yet
+
+New catalog entries can take a while to appear in an existing installation. You can add the repository directly instead:
+
+- **Marketplace**: **Settings → Marketplace → Add from link**, enter `https://github.com/fissssssh/storage-monitor-card`, select **Dashboard** if asked, then install it.
+- **HACS**: **HACS → Dashboard → ⋮ → Custom repositories**, add the same URL with category **Dashboard**, then download it.
 
 ### Dashboard resources
 
@@ -82,6 +84,7 @@ npm run build
 ```
 
 Install `dist/storage-monitor-card.js` the same way as the manual method.
+<!-- ha-marketplace:exclude-end -->
 
 ## Example configuration
 

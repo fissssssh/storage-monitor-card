@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add Storage Monitor Card to the HACS/Marketplace default catalog.
+- Documentation: lead with installing from the catalog; keep the custom repository steps as a fallback, and hide the GitHub-only installation section in the Marketplace.
+
 ## 0.1.1
 
 - Enable TypeScript legacy decorator compatibility (`experimentalDecorators`) for Lit's `@property` and `@state` decorators.
